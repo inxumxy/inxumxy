@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="assets/banner.svg" alt="banner" width="100%" />
+</p>
 
-<!--
-**inxumxy/inxumxy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="assets/orbit.svg" alt="orbit" width="100%" />
+</p>
 
-Here are some ideas to get you started:
+<p align="center">
+  <img src="assets/terminal.svg" alt="shell" width="100%" />
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="assets/panels.svg" alt="panels" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/divider.svg" alt="aurora" width="100%" />
+</p>
